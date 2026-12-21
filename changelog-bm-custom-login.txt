@@ -1,5 +1,25 @@
 == Changelog ==
 
+= 3.5.0 (2026-12-03) =
+* Redesigned settings screen, now under Appearance → Login Customizer (Network Admin keeps it under Settings), with a live preview you can click to edit, a searchable list of the login page's elements, and a preview toolbar for width, zoom and the log in, lost password and registration screens
+* Contrast checks mark hard-to-read colors in the preview and offer one-click fixes
+* A Getting started card helps set the logo and colors on a first visit
+* Settings history: see earlier saves and restore one after reviewing what it changes
+* The plugin can be activated on individual sites of a multisite network
+* With network activation, every site uses the network's login design; settings from earlier versions carry over when the plugin is activated per site
+* With per-site activation on multisite, the password reset and account setup forms use the plugin's design without the site's Custom CSS
+* The settings screen uses right-to-left styles in right-to-left languages
+* On a network-activated install, managing the plugin requires current super admin status as well as the managing capability
+* Fixed settings not saving when a theme or custom font offered variable or unspecified font weights
+* Fixed the "Hidden, checked" Remember Me option so it keeps users signed in
+* Fixed characters such as "&" showing incorrectly in button labels, field placeholders, and the password reset and registration notices
+* Fixed image previews for images without a medium size, and saved gradients showing up in solid color pickers
+* In Network Admin, the login form container's background image setting shows the same notice as the other image settings
+* Fixed a problem rendering the login page on some PHP 7.4 setups
+* Compatibility with WordPress 7.2 confirmed
+* Dependencies updated
+* Code improvements
+
 = 3.4.0 (2026-10-30) =
 * Background color settings now accept gradients from the picker's Gradient tab; a saved gradient used to be emptied
 * Templates that put the Log In button on its own line keep their spacing on WordPress 7.1.1 and later

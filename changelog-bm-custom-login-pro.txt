@@ -1,5 +1,23 @@
 == Changelog ==
 
+= 1.5.0 (2026-12-03) =
+* Incorporate updates introduced in the free plugin (version 3.5.0)
+* New Templates gallery with layout filters and a larger preview that shows each template's layout and what moves on the page; applying a template keeps the site's logo, texts, links and Behavior settings
+* The Getting started card adds a template step with six featured templates
+* Redirect rules are an ordered list edited in a dialog, with a new "After logout" destination that works with the custom login address
+* Login pages with moving content (two or more autoplaying slides, an animated gradient, or a video) show a Pause button
+* On multisite, password reset links lead to the login page of a site that serves the reset
+* Public forms that submit to admin-post.php work with the custom login address enabled
+* Fixed custom login links when WordPress is installed in a different directory than the site address, and when the custom login slug is "0"
+* Fixed the admin bar logout link after settings were edited while a save was in progress
+* Fixed license activation when two license saves overlap
+* WordPress privacy tools erase a user's redirect rule assignments, and personal data exports include assignments kept in the settings history
+* A deleted user's redirect assignments are removed from the settings and their history, and uninstalling the plugin removes all personal assignments
+* Update notices during an update server outage leave out download links that have expired
+* Compatibility with WordPress 7.2 confirmed
+* Dependencies updated
+* Code improvements
+
 = 1.4.0 (2026-10-30) =
 * Incorporate updates introduced in the free plugin (version 3.4.0)
 * "Use this template" now changes design settings only; it used to also clear the license key, the custom login path, the redirect rules and custom texts

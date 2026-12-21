@@ -1,5 +1,15 @@
 == Changelog ==
 
+= 1.0.3 (2026-12-03) =
+* When the Imprint check cannot tell whether the site has an imprint page, it says so, links to the list of pages, and creates no new draft
+* Fixed the setup wizard showing an empty screen at the logo step on WordPress 6.8
+* The setup wizard and the brand identity card work with the in-browser image processing WordPress 7.2 offers for uploads
+* The autoloaded options check leaves WordPress 7.2's new wp_random_base option alone
+* Background task processing checks a request token before it runs
+* Compatibility with WordPress 7.2 confirmed
+* Dependencies updated
+* Code improvements
+
 = 1.0.2 (2026-11-23) =
 * The setup wizard shows how many pages, posts and other entries the demo adds, and which demo page becomes the front page
 * Demo content is imported in full on the first run, including fields that hold a list

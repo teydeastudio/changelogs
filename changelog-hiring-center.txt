@@ -1,5 +1,43 @@
 == Changelog ==
 
+= 1.11.0 (2026-12-21) =
+* Jobs are ready for Google's job search: JobPosting data is sent only for jobs Google can show, and a readiness check lists what each job is missing
+* The job editor has a Google Jobs panel and a pre-publish checklist, and All Jobs has a Google Jobs column and a "Not ready for Google" view
+* The settings' "Ready for Google Jobs" page counts the jobs missing each detail and links to them
+* Set your organization and the places people work once in the settings, with a default location for new jobs
+* Built-in job details: location, workplace, employment type, salary, closing date and whether the job accepts applications, each of which can be required before publishing
+* Pause a job: its page stays up and says applications are closed, and the job leaves job lists, search and Google until you resume it
+* With Teydea Content Expiry active, a job's applications pause on its closing date
+* New About us block
+* The single job and job archive pages come from block templates the plugin provides
+* All Jobs has new columns, views, filters, bulk actions (including Set location) and first-run steps
+* Redesigned settings screen with Organization, Job fields, Job pages and Search engines tabs
+* Existing settings and job details move to the new format on update
+* Old links to jobs and the job list redirect after you change their address in the settings
+* Salaries with a malformed currency code are left out of job pages and structured data
+* Links with percent-encoded characters keep them when saved
+* Job archive setup stops and shows its notice when a bundled pattern cannot load, so it can be tried again
+* Required date fields start on the site's current date
+* Later updates load the plugin's code before replacing its files, which avoids errors during the update
+* Dependencies updated
+* Code improvements
+
+= 1.10.0 (2026-12-03) =
+* Settings history: see earlier saves and restore one after reviewing what it changes
+* Personal data erasure requests remove matching application contact email addresses from jobs, and the Apply block stops showing them
+* Job search and filters stay on the job archive when the site uses Plain permalinks
+* Yes/No and Job characteristics filters match older jobs that use the default value
+* The filter block offers the specification types it can display
+* Specification list and characteristics blocks for the same job each show their own selection
+* Renamed or removed specifications appear updated on job pages right after saving the settings
+* A job's integer value above the maximum is kept when the maximum is turned off
+* After a theme switch, a theme that provides its own job archive keeps it
+* Administrators see a notice when the job archive template could not be created, with steps to try again
+* When a settings save or load fails, the screen explains why and offers details to copy
+* Compatibility with WordPress 7.2 confirmed
+* Dependencies updated
+* Code improvements
+
 = 1.9.0 (2026-10-30) =
 * Suggested privacy policy text for application contact emails is now available in WordPress's Privacy Policy Guide
 * Personal-data exports now include application contact emails and the jobs they belong to

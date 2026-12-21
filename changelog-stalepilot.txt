@@ -1,5 +1,43 @@
 == Changelog ==
 
+= 1.4.0 (2026-12-21) =
+* Other plugins can add their own expiry actions and supply the expiry date for their post types; those post types show in the Expiry column, Quick Edit, Bulk Edit, the dashboard widget and the Classic Editor box
+* Expiry notices and advance warnings are sent as a separate email to each recipient, in the background
+* Turning advance warnings off also stops warnings that are already scheduled
+* The edit link in notification emails is included when the email is sent in the background
+* An expiry notice that could not be queued is tried again
+* Restoring a post from Trash and saving its expiry are handled one at a time, and each expiry save checks again that the editor can still edit the post
+* An expiry that falls due while its post is in Trash is skipped
+* Notification recipients stay selected when the list is edited before every name has loaded
+* A notification recipient whose account is not found stays in the list, with a note naming it
+* On multisite, user search in the settings lists members of the current site, and network settings can include users from any site in the network
+* When only part of a settings save is stored, the changes stay unsaved so Save can try again
+* Updates from this version onward load the plugin's code before its files are replaced, which avoids an error that could appear while updating
+* Background tasks count a retry only when the task actually starts, and overlapping runs on older MySQL and MariaDB versions are kept apart
+* Dependencies updated
+* Code improvements
+
+= 1.3.0 (2026-12-03) =
+* Settings history: see earlier saves and restore one after reviewing what it changes
+* Dates in the Timed Content block and shortcode are read in the site's timezone
+* Dates around a daylight saving time change, and on sites set to UTC+0, show the correct offset
+* The "Use content expiry date" toggle in the Timed Content block stays available after the post's expiry is removed, so another timing option can be chosen
+* Public custom post types offered in the settings stay selected after saving
+* Bulk Edit with "No Change" keeps the expiry action another editor saved at the same time
+* Clearing or postponing an expiry through the REST API updates the scheduled expiry to match
+* Expiry processing and changes to a post's expiry date are handled one at a time; if a save overlaps with processing, the editor asks you to save the expiry again
+* Background tasks run more reliably when two workers overlap, and old task records are cleaned up in smaller batches
+* Background task processing checks a request token before it runs
+* When a settings save or load fails, the screen explains why and offers details to copy
+* Notification recipients include a user whose username is "0"
+* Deactivating the plugin for a whole network runs its cleanup on every site
+* Deleting a user account removes it from the notification recipients, and uninstalling the plugin removes its settings from every site
+* Personal data exports and erasure requests also cover notification recipients kept in the settings history
+* Settings load with fewer database queries, and ordinary front-end requests skip loading them
+* Compatibility with WordPress 7.2 confirmed
+* Dependencies updated
+* Code improvements
+
 = 1.2.0 (2026-10-30) =
 * Editors can undo an automated expiry with a new "Restore previous status" action in the Posts and Pages lists, and the Expiry column shows the status a post had before it expired
 * Fixed expiry dates set across a daylight saving change being stored an hour off
