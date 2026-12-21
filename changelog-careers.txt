@@ -1,5 +1,22 @@
 == Changelog ==
 
+= 2.1.0 (2026-12-21) =
+* New sites set up from the Careers demo get the job fields the demo jobs use (Paid time off, Relocation bonus, Industry, Work hours and others), so imported jobs keep their details; a site that already has job fields keeps its own
+* Job pages show Teydea Hiring Center's About us block, and the vacancy filters and job details use the plugin's built-in workplace and employment type fields (Teydea Hiring Center 1.11.0)
+* The "See all open positions" links in the homepage's teams and departments section open the vacancy archive
+* Inter and Source Serif 4 now include Polish and other Central European letters, and all three fonts include the Latin Extended, Cyrillic, Greek and Vietnamese character sets
+* Links in dark sections use the section's accent color, so they stand out from the surrounding text
+* Better child theme support: inherited templates show the header and footer, and the theme's stylesheet loads on the front end and in the editor; a child theme enqueues its own style.css
+* The setup notice stays until Teydea Site Assistant's wizard has set the site up for Careers, even after a wizard run for another theme
+* Users who can activate plugins can activate an already installed Teydea Site Assistant from the setup notice
+* Fixed an error that could appear right after updating the theme from an uploaded ZIP file
+* The readme lists the external services the setup notice and the wizard contact
+* Unused images removed, which makes the theme download smaller
+* Requires WordPress 6.8 or later
+* Compatibility with WordPress 7.2 confirmed
+* Dependencies updated
+* Code improvements
+
 = 2.0.0 (2026-09-08) =
 * The homepage is now a page you edit rather than a fixed template; on an existing site, create it once as described under "Building your site" in the theme's readme
 * Template parts are now the header and the footer only, so editing a section on one page no longer changes it on another
